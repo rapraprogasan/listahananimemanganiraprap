@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loading...</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #1a1a2e;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            color: white;
+            flex-direction: column;
+        }
+        
+        .loading-image {
+            width: 150px;
+            height: 150px;
+            margin-bottom: 20px;
+            animation: spin 2s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        p {
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <img src="loading-anime.gif" alt="Loading..." class="loading-image">
+    <p>Loading your anime memories...</p>
+    
+    <script>
+        // Redirect after loading
+        setTimeout(() => {
+            window.location.href = "index.html";
+        }, 3000);
+    </script>
+</body>
+</html>
